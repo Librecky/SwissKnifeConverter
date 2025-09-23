@@ -1,4 +1,4 @@
-
+<img width="841" height="198" alt="ascii-art-text (1)" src="https://github.com/user-attachments/assets/8f36ab60-5745-42b8-8e4a-af1011ceceba" />
 Fast UI for FFmpeg in Python.
 
 ## Authors
